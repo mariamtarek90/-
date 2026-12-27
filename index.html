@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الحوسبة الطرفية والمدن الذكية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="brand">
+        <span class="brand-badge">بحث علمي</span>
+        <span class="brand-title">الحوسبة الطرفية والمدن الذكية</span>
+      </div>
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn btn-outline" type="button">
+          <span id="themeIcon">🌙</span>
+          <span id="themeText">الوضع الليلي</span>
+        </button>
+        <a href="الحوسبة الطرفية والمدن الذكية.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          📄 فتح البحث (PDF)
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+
+    <!-- Hero -->
+    <section class="hero-card">
+      <p class="hero-tag">مشروع مادة البرمجة والذكاء الاصطناعي • الصف الثاني الثانوي 2026</p>
+      <h1 class="hero-title">الحوسبة الطرفية والمدن الذكية:<br />نحو كفاءة أعلى لاستهلاك الطاقة</h1>
+      <p class="hero-desc">
+        بدلاً من إرسال جميع البيانات الخام إلى السحابة، تقوم الحوسبة الطرفية بمعالجتها محلياً قرب المستشعر،
+        مما يقلل حمل الشبكة ويوفر الطاقة ويحقق استجابة فورية.
+      </p>
+      <div class="hero-stats">
+        <div class="stat-pill"><strong>85%</strong> توفير في نقل البيانات</div>
+        <div class="stat-pill"><strong>4 طبقات</strong> معمارية IoT</div>
+        <div class="stat-pill"><strong>4.5 J</strong> بدلاً من 30 J</div>
+      </div>
+    </section>
+
+    <!-- Quick Comparison -->
+    <section class="card">
+      <h2>السحابية مقابل الطرفية</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>وجه المقارنة</th>
+              <th>الحوسبة السحابية (Cloud)</th>
+              <th>الحوسبة الطرفية (Edge)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>مكان المعالجة</strong></td>
+              <td>مراكز بيانات بعيدة</td>
+              <td>قرب المستشعر محلياً</td>
+            </tr>
+            <tr>
+              <td><strong>البيانات المنقولة</strong></td>
+              <td>عالية (بيانات خام)</td>
+              <td>منخفضة (ملخصات فقط)</td>
+            </tr>
+            <tr>
+              <td><strong>زمن الاستجابة</strong></td>
+              <td>أعلى</td>
+              <td>منخفض جداً وفوري</td>
+            </tr>
+            <tr>
+              <td><strong>طاقة الشبكة</strong></td>
+              <td>استهلاك كبير</td>
+              <td>استهلاك أقل بكثير</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Applications & IoT Layers -->
+    <section class="grid-2">
+      <div class="card">
+        <h2>أبرز التطبيقات</h2>
+        <div class="mini-grid">
+          <div class="mini-box">
+            <strong>💡 الإنارة الذكية</strong>
+            <p>ضبط الإضاءة تلقائياً عند وجود حركة.</p>
+          </div>
+          <div class="mini-box">
+            <strong>🚦 إدارة المرور</strong>
+            <p>تعديل الإشارات محلياً حسب الكثافة.</p>
+          </div>
+          <div class="mini-box">
+            <strong>🏢 المباني الذكية</strong>
+            <p>تنظيم التكييف والإضاءة حسب الأفراد.</p>
+          </div>
+          <div class="mini-box">
+            <strong>⚡ الشبكات الكهربائية</strong>
+            <p>رصد الأعطال وتوزيع الأحمال لحظياً.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>طبقات IoT وبروتوكولات الطاقة</h2>
+        <ul class="layers-list">
+          <li><span>1</span> <strong>الاستشعار:</strong> الحساسات والكاميرات.</li>
+          <li><span>2</span> <strong>الشبكة:</strong> بروتوكولات خفيفة (MQTT / CoAP / LoRaWAN).</li>
+          <li class="active"><span>3</span> <strong>الطرفية (Edge):</strong> تصفية البيانات واتخاذ القرار الفوري.</li>
+          <li><span>4</span> <strong>السحابة:</strong> التخزين طويل المدى وتدريب النماذج.</li>
+        </ul>
+        <div class="formula-box" dir="ltr">
+          E<sub>total</sub> = E<sub>sense</sub> + E<sub>local</sub> + E<sub>tx</sub>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Simulator -->
+    <section class="card">
+      <div class="section-top">
+        <h2>محاكي توفير الطاقة والبيانات</h2>
+        <button id="resetSimBtn" class="btn btn-sm btn-outline" type="button">إعادة ضبط</button>
+      </div>
+
+      <div class="sim-grid">
+        <div class="controls-box">
+          <div class="control">
+            <label>عدد المستشعرات <span id="numSensorsVal">100</span></label>
+            <input type="range" id="numSensors" min="10" max="500" step="10" value="100" />
+          </div>
+          <div class="control">
+            <label>القراءات / ساعة <span id="readingsPerHourVal">60</span></label>
+            <input type="range" id="readingsPerHour" min="10" max="120" step="10" value="60" />
+          </div>
+          <div class="control">
+            <label>حجم القراءة (KB) <span id="rawKbVal">10</span></label>
+            <input type="range" id="rawKb" min="1" max="50" step="1" value="10" />
+          </div>
+          <div class="control">
+            <label>نسبة المرسل من الطرفية <span id="edgeRatioVal">15%</span></label>
+            <input type="range" id="edgeRatio" min="5" max="80" step="5" value="15" />
+          </div>
+        </div>
+
+        <div class="output-box">
+          <div class="kpi-row">
+            <div class="kpi">
+              <small>السحابة (KB/ساعة)</small>
+              <strong id="cloudDataOut" dir="ltr">60,000</strong>
+            </div>
+            <div class="kpi highlight">
+              <small>الطرفية (KB/ساعة)</small>
+              <strong id="edgeDataOut" dir="ltr">9,000</strong>
+            </div>
+            <div class="kpi">
+              <small>نسبة التوفير</small>
+              <strong id="savingsPercentOut" dir="ltr">85.0%</strong>
+            </div>
+            <div class="kpi">
+              <small>الطاقة (سحابة / طرفية)</small>
+              <strong id="energyOut" dir="ltr">30.00 / 4.50 J</strong>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="energyChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Python Code -->
+      <div class="code-box">
+        <div class="code-head">
+          <span><strong>simulation.py</strong> — نفس المعادلات بلغة Python</span>
+          <button id="copyCodeBtn" class="btn btn-sm btn-outline" type="button">نسخ الكود</button>
+        </div>
+        <pre dir="ltr"><code id="pythonCodeBlock"></code></pre>
+      </div>
+    </section>
+
+    <!-- Footer Summary -->
+    <section class="card summary-card">
+      <div>
+        <h3>الخلاصة</h3>
+        <p>الدمج بين الحوسبة الطرفية والسحابية (البنية الهجينة) هو الحل الأمثل لتحقيق سرعة استجابة عالية وكفاءة في استهلاك الطاقة داخل المدن الذكية.</p>
+      </div>
+      <a href="الحوسبة الطرفية والمدن الذكية.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+        📄 قراءة البحث الكامل والمراجع (PDF)
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>الحوسبة الطرفية والمدن الذكية — 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
